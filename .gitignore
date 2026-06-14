@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.mypy_cache/
+matrix_analysis.png
+matrix_env/
+venv/
+.venv/
